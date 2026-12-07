@@ -1,6 +1,6 @@
 # Asifur Rahaman
 
-**ML, DL & Quant Researcher · Founder, [Quaiseek](https://quaiseek.com/)**
+**ML, DL & Quant Researcher · Founder, [Quaiseek](https://quaiseek.com/)**<br>
 MSc Financial Engineering (WorldQuant University) · BSc Electrical and Electronic Engineering (CUET)
 
 ### Research theme: sign reversals across environments
